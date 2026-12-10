@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.7",
+          "buildVersion": "7",
+          "date": "2026-12-10T06:54:53Z",
+          "localizedDescription": "Add in-app Updates screen\n\nNew Updates tab: shows your version, checks for new builds, lists what's new,\nand installs through Feather with one tap. Also: skip a version, version\nhistory, auto-check and banner toggles, add the source to Feather.",
+          "downloadURL": "https://github.com/diffrent1456-create/glassesvision-releases/releases/download/v1.0.7/GlassesVision.ipa",
+          "size": 58577178,
+          "minOSVersion": "17.2"
+        },
+        {
           "version": "1.0.6",
           "buildVersion": "6",
           "date": "2026-12-10T06:06:56Z",
@@ -25,11 +34,11 @@
           "minOSVersion": "17.2"
         }
       ],
-      "version": "1.0.6",
-      "versionDate": "2026-12-10T06:06:56Z",
-      "versionDescription": "In-app updates via Feather source, remove duplicate boxes, low-light boost",
-      "downloadURL": "https://github.com/diffrent1456-create/glassesvision-releases/releases/download/v1.0.6/GlassesVision.ipa",
-      "size": 58517541
+      "version": "1.0.7",
+      "versionDate": "2026-12-10T06:54:53Z",
+      "versionDescription": "Add in-app Updates screen\n\nNew Updates tab: shows your version, checks for new builds, lists what's new,\nand installs through Feather with one tap. Also: skip a version, version\nhistory, auto-check and banner toggles, add the source to Feather.",
+      "downloadURL": "https://github.com/diffrent1456-create/glassesvision-releases/releases/download/v1.0.7/GlassesVision.ipa",
+      "size": 58577178
     }
   ],
   "news": []
