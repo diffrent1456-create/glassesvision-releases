@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.8",
+          "buildVersion": "8",
+          "date": "2026-12-10T07:03:12Z",
+          "localizedDescription": "New Updates screen + Gallery\n\n\u2022 Updates screen redesigned: glowing version slider with a liquid glass knob, settings card, and Slide to Update\n\u2022 New Gallery tab: every video you process is kept here automatically (play, share, delete)\n\u2022 Save to Photos still works from the result screen and the Gallery\n\u2022 Gallery videos also show up in the Files app",
+          "downloadURL": "https://github.com/diffrent1456-create/glassesvision-releases/releases/download/v1.0.8/GlassesVision.ipa",
+          "size": 58727114,
+          "minOSVersion": "17.2"
+        },
+        {
           "version": "1.0.7",
           "buildVersion": "7",
           "date": "2026-12-10T06:54:53Z",
@@ -34,11 +43,11 @@
           "minOSVersion": "17.2"
         }
       ],
-      "version": "1.0.7",
-      "versionDate": "2026-12-10T06:54:53Z",
-      "versionDescription": "Add in-app Updates screen\n\nNew Updates tab: shows your version, checks for new builds, lists what's new,\nand installs through Feather with one tap. Also: skip a version, version\nhistory, auto-check and banner toggles, add the source to Feather.",
-      "downloadURL": "https://github.com/diffrent1456-create/glassesvision-releases/releases/download/v1.0.7/GlassesVision.ipa",
-      "size": 58577178
+      "version": "1.0.8",
+      "versionDate": "2026-12-10T07:03:12Z",
+      "versionDescription": "New Updates screen + Gallery\n\n\u2022 Updates screen redesigned: glowing version slider with a liquid glass knob, settings card, and Slide to Update\n\u2022 New Gallery tab: every video you process is kept here automatically (play, share, delete)\n\u2022 Save to Photos still works from the result screen and the Gallery\n\u2022 Gallery videos also show up in the Files app",
+      "downloadURL": "https://github.com/diffrent1456-create/glassesvision-releases/releases/download/v1.0.8/GlassesVision.ipa",
+      "size": 58727114
     }
   ],
   "news": []
