@@ -14,7 +14,22 @@
       "iconURL": "https://raw.githubusercontent.com/diffrent1456-create/glassesvision-releases/main/icon.png",
       "tintColor": "3CE6FF",
       "category": "utilities",
-      "versions": []
+      "versions": [
+        {
+          "version": "1.0.6",
+          "buildVersion": "6",
+          "date": "2026-12-10T06:06:56Z",
+          "localizedDescription": "In-app updates via Feather source, remove duplicate boxes, low-light boost",
+          "downloadURL": "https://github.com/diffrent1456-create/glassesvision-releases/releases/download/v1.0.6/GlassesVision.ipa",
+          "size": 58517541,
+          "minOSVersion": "17.2"
+        }
+      ],
+      "version": "1.0.6",
+      "versionDate": "2026-12-10T06:06:56Z",
+      "versionDescription": "In-app updates via Feather source, remove duplicate boxes, low-light boost",
+      "downloadURL": "https://github.com/diffrent1456-create/glassesvision-releases/releases/download/v1.0.6/GlassesVision.ipa",
+      "size": 58517541
     }
   ],
   "news": []
