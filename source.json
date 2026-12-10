@@ -1,0 +1,21 @@
+{
+  "name": "Glasses Vision",
+  "identifier": "com.glassesvision.source",
+  "subtitle": "Object tracking for Ray-Ban Meta glasses videos",
+  "iconURL": "https://raw.githubusercontent.com/diffrent1456-create/glassesvision-releases/main/icon.png",
+  "website": "https://github.com/diffrent1456-create/glassesvision-releases",
+  "apps": [
+    {
+      "name": "Glasses Vision",
+      "bundleIdentifier": "com.glassesvision.app",
+      "developerName": "Glasses Vision",
+      "subtitle": "See what your glasses see",
+      "localizedDescription": "Adds smooth object-tracking boxes to videos recorded with Ray-Ban Meta glasses, identifies objects in photos, and streams the glasses' camera live (live view needs Meta Developer Mode).",
+      "iconURL": "https://raw.githubusercontent.com/diffrent1456-create/glassesvision-releases/main/icon.png",
+      "tintColor": "3CE6FF",
+      "category": "utilities",
+      "versions": []
+    }
+  ],
+  "news": []
+}
