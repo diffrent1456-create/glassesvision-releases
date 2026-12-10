@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.11",
+          "buildVersion": "11",
+          "date": "2026-12-10T07:23:57Z",
+          "localizedDescription": "Fix certificate file picker\n\n\u2022 .p12 and .mobileprovision files can be selected now (they were grayed out)\n\u2022 Pick both files at once",
+          "downloadURL": "https://github.com/diffrent1456-create/glassesvision-releases/releases/download/v1.0.11/GlassesVision.ipa",
+          "size": 61049234,
+          "minOSVersion": "17.2"
+        },
+        {
           "version": "1.0.10",
           "buildVersion": "10",
           "date": "2026-12-10T07:19:03Z",
@@ -61,11 +70,11 @@
           "minOSVersion": "17.2"
         }
       ],
-      "version": "1.0.10",
-      "versionDate": "2026-12-10T07:19:03Z",
-      "versionDescription": "Update inside the app with your certificate\n\n\u2022 New Certificate row: add your .p12, password and .mobileprovision once\n\u2022 Slide to Update now downloads, signs and installs right in the app (no Feather)\n\u2022 Shows Downloading / Signing / Installing progress in the slide bar\n\u2022 Certificate status check (valid / revoked / expired)",
-      "downloadURL": "https://github.com/diffrent1456-create/glassesvision-releases/releases/download/v1.0.10/GlassesVision.ipa",
-      "size": 61049805
+      "version": "1.0.11",
+      "versionDate": "2026-12-10T07:23:57Z",
+      "versionDescription": "Fix certificate file picker\n\n\u2022 .p12 and .mobileprovision files can be selected now (they were grayed out)\n\u2022 Pick both files at once",
+      "downloadURL": "https://github.com/diffrent1456-create/glassesvision-releases/releases/download/v1.0.11/GlassesVision.ipa",
+      "size": 61049234
     }
   ],
   "news": []
